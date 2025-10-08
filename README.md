@@ -9,11 +9,13 @@
 
 2.The template of the random access iterator class Iterator for the Matrix template:
 •   the iterator class must be declared in the context of the matrix class template (in this case, the iterator class automatically becomes a template);
+
 The iterator class must contain sufficient data to determine the current position in the matrix, to move "back" and "forward" relative to this position, and to determine the boundaries of the matrix.
 
 Testing of the developed templates should be permormed on a container of elements of type int: the matrix should be initialized with random values in thr range [0;100),and then the sort algoritm should be applied to it.
 
-Iterator order 
+Iterator order
+
 • The snail,beginning with the top right corner to the left.
 
 
@@ -22,6 +24,7 @@ Class Matrix
 Matrix - is an realisation of two-dimensional array.It uses a dynamic memory allocation for storing elements and providing iterator for traverting the array like snail
 
 The main method
+
 1.Constructors and Destructor
   • Matrix(unsigned row, unsigned col)
   Parameterized constructor that allocates memory for a two-dimensional array of size row x col and initializes a random number generator.
