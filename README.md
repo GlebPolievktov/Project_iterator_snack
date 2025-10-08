@@ -1,7 +1,9 @@
 # Project_iterator_snack
 1.The template of the Matrix container class, which stores elements of the ItemType type in the form of a rectangular matrix (two-dimensional array) with dynamic memory allocation (the number of rows and columns of the matrix are passed as parameters to the class constructor). Methods of the class template:
 •   The Rule of Three;
+
 •   operation 0 overload pattern for organizing access to matrix elements (read and write options; the operation must take the indexes of the element in the matrix as input);
+
 •   templates of the begin and end methods, which return an iterator (see below) of the beginning and end of the matrix.
 
 2.The template of the random access iterator class Iterator for the Matrix template:
