@@ -28,13 +28,20 @@ The main method
 1.Constructors and Destructor
   • Matrix(unsigned row, unsigned col)
   Parameterized constructor that allocates memory for a two-dimensional array of size row x col and initializes a random number generator.
+  
   • ~Matrix() Destructor for freeing memory
+  
   • Matrix(const Matrix<T>& mat) Copy constructor. Creates a new array by copying the contents from another array
+  
   • Matrix<T>& operator=(const Matrix<T>& mat) Assignment operator. Copies the contents from one array to another, clearing the memory if the array is already initialized.
+  
 2. Accessing elements
+   
   • const T& operator((int i, int j) const Returns the array element at the specified indices (read-only). Throws a std::range error if the indices are negative.
+  
   • T& operator((int i, int j) Returns the array element at the specified indices (read-write). It also throws an exception for negative indexes.
-3. Operator overload << friend std::ostream& operator<<(std::ostream& os, const Matrix<T>& mat) Outputs an array to the os stream.
+  
+4. Operator overload << friend std::ostream& operator<<(std::ostream& os, const Matrix<T>& mat) Outputs an array to the os stream.
 
 
 Class Iterator
@@ -48,11 +55,17 @@ Constructors
   • Iterator (T ***begin, int ＿x, int ＿y, unsigned rows, unsigned cols) is a parameterized constructor that initializes the x, y coordinates, as well as the number of rows and columns of the matrix.       
 Operator overloading
   • operator*() - Returns the current array element.
+  
   • operator++() / operator--() - Moves to the next/previous element in the snail.
+  
   • operator-(int n) / + (int n) - Shifts the index by the specified number of elements.
+  
   • operator= ()/operator!=() - Compares iterators.
+  
   • operator<() /operator>() - Checks the order of iterators.
+  
   • operator[]() - Shifts the index by the specified number of positions and retrieves the element from that cell. 
+  
 
 The begin() and end() methods return iterators to the beginning and end of the array.
 
