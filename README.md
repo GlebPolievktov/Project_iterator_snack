@@ -1,4 +1,4 @@
-# Project_iterator_snack
+# Project_iterator_snail
 1.The template of the Matrix container class, which stores elements of the ItemType type in the form of a rectangular matrix (two-dimensional array) with dynamic memory allocation (the number of rows and columns of the matrix are passed as parameters to the class constructor). Methods of the class template:
 
 •   The Rule of Three;
